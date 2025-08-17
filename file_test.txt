@@ -1,0 +1,60 @@
+                       ###test  de niveau en java ####
+##Partie 1:Questions théoriques
+
+1. une variable en java c'est un element qu'on le donne un nom et il stocke un valeur on le declare comme ceci :
+booléen disponible;
+
+
+2.les types primitifs je pense que ce sont les types des variable que nous avons stocké tandisque  les objets ce sont les valeurs qu'on donne a ce variable 
+
+
+3.exemple de types primitifs:
+
+booléen : oui , non
+int : 0, 1 ,2, 3 etc..
+double : 0,1, 0,2 etc..
+
+4.le différence entre equals et == :
+"==" on l'utilise pour comparer deux nombres tandisque equals 
+
+5.Une boucle for est un boucle qui parcours des elements comme les nombres etc aussi qui permets de faire des comparaisons 
+exemple de boucle for:
+
+for(k=1, K>=2, k++){
+system.out.printIn(k)
+} 
+
+6.la différence entre while et do-while:
+while on l'utilise pour verifier un condition avant le demarer tandisque do-while il permet d'executer un commande avant de verifier la condition 
+
+
+7. static nous indique que la methode apartient à la classe
+
+
+9.
+public: nous indique que la classe est accesible partout
+priavte :nous indique que la classe est accesible dans le classe seul
+procted : nous indique que la classe est accesible dans le classe et les sous classe
+
+
+12. le mot final signifie que ce qu'on à ajouté déja dans le variable est fixe et on ne peut pas le changer
+
+
+13. une exception est une erreur qui vient lors de l'execution d'un code manquante ou qui n'est pas correcte.
+
+
+14.Exemple d'utilisation try catch:
+try {
+    int O = 2 / 0;
+} catch (ArithmeticException e) {
+    System.out.println("y'a une erreur");
+}
+
+
+15. Array en java c'est une liste des elements qui ont le meme types
+
+16.La différence c'est que arraylist on peut ajouter des elemnts dans le liste tandisque array le tableau est fixe.
+
+
+
+18.this fait refférence a l'objet qu'on utilise
